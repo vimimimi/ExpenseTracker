@@ -14,7 +14,6 @@ firebase_session.json
 # Personal transaction data
 expenses.json
 transactions.json
-transactions.csv
 
 # Other local files
 .env
