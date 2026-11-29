@@ -1,0 +1,21 @@
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python temporary files
+__pycache__/
+*.py[cod]
+
+# Firebase credentials and session
+firebase_config.json
+firebase_session.json
+
+# Personal transaction data
+expenses.json
+transactions.json
+transactions.csv
+
+# Other local files
+.env
+.DS_Store
